@@ -1,0 +1,18 @@
+{
+    "id": 0,
+    "category": {
+        "id": 0,
+        "name": "changeme"
+    },
+    "name": "changeme",
+    "photoUrls": [
+        "no photo"
+    ],
+    "tags": [
+        {
+            "id": 0,
+            "name": "changeme"
+        }
+    ],
+    "status": "available"
+}
